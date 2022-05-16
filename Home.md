@@ -2,6 +2,8 @@ Welcome to the Jet-Bike wiki!
 
 # How everything connects
 ![](https://github.com/DeWachterGianni/Jet-Bike/blob/main/Github%20Data/Connection%20diagram.png)
+* Note: The red connection from the Controller to the External Hub is an ethernet cable. This is so that I don't have to connect 3 seperate cables from the ECU to the Controller.
+* Note: The EDT-sio port on the ECU can also be used to connect the [EDT](https://github.com/DeWachterGianni/Jet-Bike/blob/main/Github%20Data/Pictures/EDT.jpg).
 
 # PWM signal range that is used
 The range sits between 1000 - 2000
