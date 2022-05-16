@@ -1,7 +1,7 @@
 Welcome to the Jet-Bike wiki!
 
 # PWM signal range that is used
-### Ranged from 1000 - 2000
+The range sits between 1000 - 2000
 * 1000 - 1250 : remote locked
 * 1250 - 2000 : throttle 0 - 100%
 
