@@ -1,5 +1,8 @@
 Welcome to the Jet-Bike wiki!
 
+# How everything connects
+![](https://github.com/DeWachterGianni/Jet-Bike/blob/main/Github%20Data/Connection%20diagram.png)
+
 # PWM signal range that is used
 The range sits between 1000 - 2000
 * 1000 - 1250 : remote locked
