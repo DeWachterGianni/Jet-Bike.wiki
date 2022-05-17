@@ -11,7 +11,7 @@
 Well I like jet engines... Wanted to test the power so I put it on my old bike.
 
 # Did it work
-YES! I reached about **68 **km/h, Almost **NICE!**
+YES! I reached about **68**km/h, Almost **NICE!**
 
 # What did I use
 * Teensy 4.0 with Arduino IDE
