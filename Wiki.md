@@ -26,11 +26,6 @@ YES! I reached about 68 km/h, Almost NICE!
 * Note: The red connection from the Controller to the External Hub is an ethernet cable. This is so that I don't have to connect 3 seperate cables from the ECU to the Controller.
 * Note: The EDT-sio port on the ECU can also be used to connect the [EDT](https://github.com/DeWachterGianni/Jet-Bike/blob/main/Github%20Data/Pictures/EDT.jpg).
 
-# PWM signal range that is used
-The range sits between 1000 - 2000
-* 1000 - 1250 : remote locked
-* 1250 - 2000 : throttle 0 - 100%
-
 # How to start
 1. Power every thing on and connect everything
 2. Place rocker switch in full forward position ( Green on display, PWM range is set to 1250 - 2000 )
@@ -61,3 +56,8 @@ If the jet engine is NOT fully running ( eather off, in startup... ), than will 
 * idle : Engine is idle and ready for use
 * -off : Engine is turning off, triggered by the release of the throttle en turning off the trim ( Rocker switch to red aka PWM set to 1000)
 * cool : Cooling down the engine after use
+
+# PWM signal range that is used
+The range sits between 1000 - 2000
+* 1000 - 1250 : remote locked
+* 1250 - 2000 : throttle 0 - 100%
