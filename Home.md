@@ -1,4 +1,6 @@
 Welcome to the Jet-Bike wiki!
+# What did I make
+![](https://github.com/DeWachterGianni/Jet-Bike/blob/main/Github%20Data/Pictures/Bike.jpeg)
 
 # What did I use
 * Teensy 4.0
