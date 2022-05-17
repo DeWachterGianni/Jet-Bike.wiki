@@ -1,9 +1,22 @@
-Welcome to the Jet-Bike wiki!
+Welcome!
+
+# Disclaimer: Please don't recreate my project, since it is not safe!
+
+
+***
+
+
 # What did I make
 ![](https://github.com/DeWachterGianni/Jet-Bike/blob/main/Github%20Data/Pictures/Bike.jpeg)
 
+# Why
+Well I like jet engines... Wanted to test the power so I put it on my old bike.
+
+# Did it work
+YES! I reached about 68 km/h, Almost NICE!
+
 # What did I use
-* Teensy 4.0
+* Teensy 4.0 with Arduino IDE
 * 2.8" SPI screen ILI9341
 * Thumb throttle from Aliexpress
 * Self-made pcb's from JLCPCB
@@ -50,4 +63,3 @@ If the jet engine is NOT fully running ( eather off, in startup... ), than will 
 * idle : Engine is idle and ready for use
 * -off : Engine is turning off, triggered by the release of the throttle en turning off the trim ( Rocker switch to red aka PWM set to 1000)
 * cool : Cooling down the engine after use
-
