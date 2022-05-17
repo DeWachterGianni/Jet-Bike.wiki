@@ -4,16 +4,16 @@
 ***
 
 
-# What did I make
+# What did I make?
 ![](https://github.com/DeWachterGianni/Jet-Bike/blob/main/Github%20Data/Pictures/Bike.jpeg)
 
-# Why
+# Why?
 Well I like jet engines... Wanted to test the power so I put it on my old bike.
 
-# Did it work
+# Did it work?
 YES! I reached about **68km/h**, Almost **NICE!**
 
-# What did I use
+# What did I use?
 * Teensy 4.0 with Arduino IDE
 * 2.8" SPI screen ILI9341
 * Thumb throttle from Aliexpress
