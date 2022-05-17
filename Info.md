@@ -21,6 +21,10 @@ YES! I reached about **68km/h**, Almost **NICE!**
 * Jet engine stuff from evoJet
 * Old bike
 
+# The code
+I must warn you, I coded this a while ago. It is a complete mess, looks like I vomited code... but hey it works.
+You can find my code [here](https://github.com/DeWachterGianni/Jet-Bike/blob/main/Teensy_RC_Sketch/Teensy_RC_Sketch.ino).
+
 # How everything connects
 ![](https://github.com/DeWachterGianni/Jet-Bike/blob/main/Github%20Data/Connection%20diagram.png)
 * Note: The red connection from the Controller to the External Hub is an ethernet cable. This is so that I don't have to connect 3 seperate cables from the ECU to the Controller.
