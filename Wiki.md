@@ -1,5 +1,3 @@
-Welcome!
-
 # Disclaimer: Please don't recreate my project, since it is not safe!
 
 
